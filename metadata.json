@@ -1,0 +1,5 @@
+{
+  "name": "LaTeXGen",
+  "description": "AI-powered LaTeX document generator. Describe your document, get compilable LaTeX code instantly, view a live preview, and export to PDF.",
+  "requestFramePermissions": []
+}
